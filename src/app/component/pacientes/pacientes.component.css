@@ -1,0 +1,12 @@
+.tabla-card {
+  margin: 24px;
+  padding: 16px;
+}
+
+.tabla-container {
+  overflow: auto;
+}
+
+table {
+  width: 100%;
+}
